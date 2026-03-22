@@ -1,0 +1,46 @@
+====================================================================
+  SAMPLE EMPLOYEE ONBOARDING DOCUMENT  –  AEGIS TEST FILE
+  WARNING: This file contains SYNTHETIC PII for testing purposes only.
+           None of the information below is real.
+====================================================================
+
+EMPLOYEE RECORD
+---------------
+Full Name    : John Michael Doe
+Email        : john.doe@acmecorp.com
+Personal     : john.m.doe+personal@gmail.com
+Phone (Work) : (415) 555-0174
+Phone (Cell) : +1-800-555-0199
+Date of Birth: 04/12/1985
+SSN          : 123-45-6789
+
+PAYMENT INFORMATION
+-------------------
+Primary Card : 4111 1111 1111 1111   (Visa – expires 12/26)
+Backup Card  : 5500 0000 0000 0004   (MasterCard)
+Corp AmEx    : 3714 496353 98431
+
+NETWORK DETAILS
+---------------
+Workstation IP: 10.20.30.41
+VPN Gateway  : 192.168.100.1
+
+MANAGER CONTACT
+---------------
+Manager Email: sarah.jones@acmecorp.com
+Manager Phone: 212.555.0100
+
+HR DEPARTMENT
+-------------
+HR Contact   : hr-support@acmecorp.com
+HR Direct    : 650-555-0132
+
+NOTES
+-----
+This document was generated automatically.
+Please contact alice@hr.acmecorp.com for any discrepancies.
+Secondary contact: compliance@acmecorp.com
+
+====================================================================
+  END OF DOCUMENT
+====================================================================

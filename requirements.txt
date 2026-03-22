@@ -1,0 +1,37 @@
+# ============================================================
+#  Aegis-Data-Shield  |  requirements.txt
+#  Python ≥ 3.10 required
+# ============================================================
+
+# ── Core NLP / Detection ─────────────────────────────────────
+spacy>=3.7.0,<4.0.0         # Named-Entity Recognition (NER) for PERSON / ORG / GPE
+# Install the language model separately:
+#   python -m spacy download en_core_web_lg   (recommended – large, high accuracy)
+#   python -m spacy download en_core_web_sm   (fallback – small, fast)
+
+# ── Real-time File Monitoring ─────────────────────────────────
+watchdog>=4.0.0,<5.0.0      # Cross-platform filesystem events (inotify / kqueue / FSEvents)
+
+# ── Reporting & Serialisation ────────────────────────────────
+# (json, re, dataclasses → stdlib; no extra dep needed)
+
+# ── Testing ──────────────────────────────────────────────────
+pytest>=7.4.0,<9.0.0        # Test runner
+pytest-cov>=4.1.0,<6.0.0    # Coverage reporting
+pytest-timeout>=2.2.0       # Per-test timeout guard
+
+# ── Code Quality / Linting ───────────────────────────────────
+ruff>=0.4.0,<1.0.0           # Ultra-fast linter + formatter (replaces flake8 + isort + pyupgrade)
+mypy>=1.9.0,<2.0.0           # Static type checker
+types-setuptools             # Type stubs for setuptools
+
+# ── Optional Extras ──────────────────────────────────────────
+# Uncomment if you need PDF / DOCX support in future releases:
+# pdfminer.six>=20221105     # PDF text extraction
+# python-docx>=1.1.0         # DOCX text extraction
+# openpyxl>=3.1.0            # XLSX text extraction
+
+# ── Dev Utilities ────────────────────────────────────────────
+python-dotenv>=1.0.0        # Load .env variables for local development
+tqdm>=4.66.0,<5.0.0         # Progress bars for batch redaction jobs
+rich>=13.7.0,<14.0.0        # Rich terminal output (optional but highly recommended)

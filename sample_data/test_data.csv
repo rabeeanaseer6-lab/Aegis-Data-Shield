@@ -1,0 +1,6 @@
+id,name,email,phone,card_number,ip_address
+1,Alice Johnson,alice.johnson@example.com,415-555-0132,4111 1111 1111 1111,192.168.0.10
+2,Bob Smith,bob.smith@company.org,+1-800-555-0174,5500 0000 0000 0004,10.20.30.40
+3,Charlie Brown,charlie@test.net,212.555.0100,3714 496353 98431,172.16.0.55
+4,Diana Prince,diana@hero.org,650-555-0177,,203.0.113.5
+5,Eve Adams,eve@example.io,+44 20 7946 0958,,198.51.100.7
