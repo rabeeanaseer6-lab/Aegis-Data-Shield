@@ -1,3 +1,4 @@
+[![Python application](https://github.com/rabeeanaseer6-lab/Aegis-Data-Shield/actions/workflows/python-app.yml/badge.svg)](https://github.com/rabeeanaseer6-lab/Aegis-Data-Shield/actions/workflows/python-app.yml)
 <div align="center">
 
 # 🛡 Aegis-Data-Shield
