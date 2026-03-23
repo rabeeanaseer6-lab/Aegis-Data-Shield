@@ -47,6 +47,11 @@ Built with a clean **Object-Oriented architecture**, strict **separation of conc
 - 🇪🇺 GDPR/CCPA data anonymisation workflows
 - 🔐 Secure data sharing and audit preparation
 - 🧪 Test-data scrubbing before committing to repositories
+  ## 🧠 Why It Matters
+
+Sensitive data leaks happen silently in logs, files, and pipelines.
+
+Aegis-Data-Shield detects and removes PII before it becomes a liability.
 
 ---
 
